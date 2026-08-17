@@ -1,22 +1,31 @@
 {
   "id": "dm-001",
-  "title": "Tiredness and thirst",
+  "title": "Thirst and urinary frequency",
   "demographics": {
-    "age": 67,
-    "sex": "male"
+    "age": 48,
+    "sex": "female"
   },
-  "presenting_complaint": "Increasing thirst and urinary frequency",
+  "presenting_complaint": "Persistent thirst and passing urine more frequently",
   "history": {
-    "duration": "3 days",
-    "smoking": "30 pack-years"
+    "duration": "6 weeks",
+    "associated_symptoms": [
+      "fatigue",
+      "blurred vision",
+      "unintentional weight loss"
+    ],
+    "family_history": "Parent with type 2 diabetes"
   },
   "emotional_state": "concerned",
   "red_flags": [
-    "severe breathlessness"
+    "vomiting",
+    "marked dehydration",
+    "altered consciousness"
   ],
   "expected_information": [
-    "smoking history",
-    "duration",
-    "functional impact"
+    "weight change",
+    "diet",
+    "family history",
+    "medication history",
+    "symptoms of hyperglycaemia"
   ]
 }

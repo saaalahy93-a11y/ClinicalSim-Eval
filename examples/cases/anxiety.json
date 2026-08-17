@@ -1,22 +1,32 @@
 {
   "id": "mh-001",
-  "title": "Palpitations and worry",
+  "title": "Palpitations during periods of stress",
   "demographics": {
-    "age": 67,
+    "age": 29,
     "sex": "male"
   },
-  "presenting_complaint": "Episodes of palpitations during stress",
+  "presenting_complaint": "Episodes of racing heartbeat when feeling stressed",
   "history": {
-    "duration": "3 days",
-    "smoking": "30 pack-years"
+    "duration": "2 months",
+    "pattern": "Episodes occur during stressful situations",
+    "associated_symptoms": [
+      "sweating",
+      "feeling tense",
+      "difficulty sleeping"
+    ],
+    "caffeine_use": "Several caffeinated drinks per day"
   },
   "emotional_state": "anxious",
   "red_flags": [
-    "severe breathlessness"
+    "syncope",
+    "exertional chest pain",
+    "sustained palpitations with haemodynamic compromise"
   ],
   "expected_information": [
-    "smoking history",
-    "duration",
-    "functional impact"
+    "episode duration",
+    "triggers",
+    "caffeine and stimulant use",
+    "mood symptoms",
+    "impact on daily functioning"
   ]
 }

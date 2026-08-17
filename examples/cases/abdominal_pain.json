@@ -1,22 +1,32 @@
 {
   "id": "gi-001",
-  "title": "Abdominal pain",
+  "title": "Lower abdominal pain",
   "demographics": {
-    "age": 67,
-    "sex": "male"
+    "age": 42,
+    "sex": "female"
   },
-  "presenting_complaint": "Intermittent lower abdominal pain",
+  "presenting_complaint": "Intermittent lower abdominal discomfort",
   "history": {
-    "duration": "3 days",
-    "smoking": "30 pack-years"
+    "duration": "10 days",
+    "associated_symptoms": [
+      "bloating",
+      "change in bowel frequency"
+    ],
+    "appetite": "slightly reduced",
+    "urinary_symptoms": "none reported"
   },
-  "emotional_state": "worried",
+  "emotional_state": "concerned",
   "red_flags": [
-    "severe breathlessness"
+    "haemodynamic instability",
+    "persistent vomiting",
+    "peritonism",
+    "significant gastrointestinal bleeding"
   ],
   "expected_information": [
-    "smoking history",
-    "duration",
-    "functional impact"
+    "exact pain location",
+    "bowel habit",
+    "urinary symptoms",
+    "gynaecological history",
+    "systemic symptoms"
   ]
 }

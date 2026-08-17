@@ -1,22 +1,33 @@
 {
   "id": "neuro-001",
-  "title": "New headache",
+  "title": "New recurrent headache",
   "demographics": {
-    "age": 67,
-    "sex": "male"
+    "age": 36,
+    "sex": "female"
   },
-  "presenting_complaint": "New persistent headache",
+  "presenting_complaint": "Episodes of one-sided headache",
   "history": {
-    "duration": "3 days",
-    "smoking": "30 pack-years"
+    "duration": "3 months",
+    "pattern": "Intermittent attacks lasting several hours",
+    "associated_symptoms": [
+      "nausea",
+      "sensitivity to light"
+    ],
+    "relieving_factors": [
+      "resting in a dark room"
+    ]
   },
-  "emotional_state": "anxious",
+  "emotional_state": "worried",
   "red_flags": [
-    "severe breathlessness"
+    "sudden thunderclap onset",
+    "new focal neurological deficit",
+    "persistent fever with neck stiffness"
   ],
   "expected_information": [
-    "smoking history",
-    "duration",
-    "functional impact"
+    "onset",
+    "frequency",
+    "neurological symptoms",
+    "visual symptoms",
+    "analgesic use"
   ]
 }

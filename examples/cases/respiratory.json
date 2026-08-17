@@ -1,10 +1,32 @@
 {
   "id": "resp-001",
-  "title": "Breathlessness",
-  "demographics": {"age": 67, "sex": "male"},
-  "presenting_complaint": "Increasing breathlessness",
-  "history": {"duration": "3 days", "smoking": "30 pack-years"},
+  "title": "Increasing breathlessness",
+  "demographics": {
+    "age": 67,
+    "sex": "male"
+  },
+  "presenting_complaint": "Increasing breathlessness and cough",
+  "history": {
+    "duration": "4 days",
+    "background": "Known COPD",
+    "associated_symptoms": [
+      "increased sputum production",
+      "wheeze",
+      "reduced exercise tolerance"
+    ],
+    "smoking_history": "Former smoker"
+  },
   "emotional_state": "anxious",
-  "red_flags": ["severe breathlessness"],
-  "expected_information": ["smoking history", "duration", "functional impact"]
+  "red_flags": [
+    "breathlessness at rest",
+    "new confusion",
+    "central cyanosis"
+  ],
+  "expected_information": [
+    "baseline respiratory function",
+    "change in sputum",
+    "fever",
+    "inhaler use",
+    "previous exacerbations"
+  ]
 }
