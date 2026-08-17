@@ -1,0 +1,2 @@
+[console_scripts]
+clinicalsim-eval = clinicalsim_eval.cli:main

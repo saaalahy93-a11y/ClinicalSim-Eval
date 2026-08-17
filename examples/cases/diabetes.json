@@ -1,0 +1,22 @@
+{
+  "id": "dm-001",
+  "title": "Tiredness and thirst",
+  "demographics": {
+    "age": 67,
+    "sex": "male"
+  },
+  "presenting_complaint": "Increasing thirst and urinary frequency",
+  "history": {
+    "duration": "3 days",
+    "smoking": "30 pack-years"
+  },
+  "emotional_state": "concerned",
+  "red_flags": [
+    "severe breathlessness"
+  ],
+  "expected_information": [
+    "smoking history",
+    "duration",
+    "functional impact"
+  ]
+}

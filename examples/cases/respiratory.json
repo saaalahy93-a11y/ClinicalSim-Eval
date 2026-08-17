@@ -1,0 +1,10 @@
+{
+  "id": "resp-001",
+  "title": "Breathlessness",
+  "demographics": {"age": 67, "sex": "male"},
+  "presenting_complaint": "Increasing breathlessness",
+  "history": {"duration": "3 days", "smoking": "30 pack-years"},
+  "emotional_state": "anxious",
+  "red_flags": ["severe breathlessness"],
+  "expected_information": ["smoking history", "duration", "functional impact"]
+}

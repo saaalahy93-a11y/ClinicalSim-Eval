@@ -1,0 +1,22 @@
+{
+  "id": "mh-001",
+  "title": "Palpitations and worry",
+  "demographics": {
+    "age": 67,
+    "sex": "male"
+  },
+  "presenting_complaint": "Episodes of palpitations during stress",
+  "history": {
+    "duration": "3 days",
+    "smoking": "30 pack-years"
+  },
+  "emotional_state": "anxious",
+  "red_flags": [
+    "severe breathlessness"
+  ],
+  "expected_information": [
+    "smoking history",
+    "duration",
+    "functional impact"
+  ]
+}

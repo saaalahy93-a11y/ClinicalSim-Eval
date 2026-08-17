@@ -1,0 +1,22 @@
+{
+  "id": "gi-001",
+  "title": "Abdominal pain",
+  "demographics": {
+    "age": 67,
+    "sex": "male"
+  },
+  "presenting_complaint": "Intermittent lower abdominal pain",
+  "history": {
+    "duration": "3 days",
+    "smoking": "30 pack-years"
+  },
+  "emotional_state": "worried",
+  "red_flags": [
+    "severe breathlessness"
+  ],
+  "expected_information": [
+    "smoking history",
+    "duration",
+    "functional impact"
+  ]
+}
